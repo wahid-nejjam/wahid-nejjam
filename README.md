@@ -107,6 +107,7 @@ J'ai mobilisé mon expérience du pilotage pour manager le service, coordonner l
 | --- | --- | --- |
 | **P01 — Découverte du parcours Data Engineer** | Premières manipulations de données : création de tableaux, filtrage, indexation et calculs. **Python · NumPy · Jupyter** | [Consulter le P01](https://github.com/wahid-nejjam/P01-decouverte-data-engineer) |
 | **P02 — Academy · EdStats** | Analyse exploratoire des données éducatives de la Banque mondiale : contrôle qualité, nettoyage, sélection des indicateurs, corrélations et présélection de marchés. **Python · Pandas · Seaborn · Jupyter** | [Consulter le projet P02](https://github.com/wahid-nejjam/P02-academy-analyse-education) |
+| **P03 — Laplace Immo** | Modélisation relationnelle, contrôle qualité, jointures et 12 requêtes d'analyse immobilière sur un extrait de 34 169 ventes. **SQL · SQLite · Python · Jupyter** | [Consulter le projet P03](https://github.com/wahid-nejjam/P03-laplace-immo) |
 
 > **Une continuité entre mes métiers.**  
 > Analyser une ligne de production, rédiger un cahier des charges ou déployer une application mobilise une même rigueur : comprendre les interactions, identifier les contraintes, vérifier le résultat et documenter le travail. C'est ce fil conducteur que je poursuis dans la data.
