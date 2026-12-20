@@ -5,7 +5,7 @@
 | Projet | Domaine | Accès |
 | --- | --- | --- |
 | P01 — Découvrez votre formation de Data Engineer | Premières manipulations de données avec Python et NumPy | [Dépôt public](https://github.com/wahid-nejjam/P01-decouverte-data-engineer) |
-| P02 — Academy · EdStats | Analyse exploratoire des données éducatives | [Dépôt public](https://github.com/wahid-nejjam/academy-analyse-education) |
+| P02 — Academy · EdStats | Analyse exploratoire des données éducatives | [Dépôt public](https://github.com/wahid-nejjam/P02-academy-analyse-education) |
 | P03 — Laplace Immo | SQL et données immobilières | Publication prévue |
 | P04 — Audit | Audit d'un environnement de données | Publication prévue |
 | P05 — Migration MongoDB | NoSQL, contrôles d'intégrité et Docker Compose | Dépôt privé actuellement |

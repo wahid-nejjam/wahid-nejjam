@@ -15,6 +15,6 @@ Des méthodes d'ingénierie industrielle transposables à l'informatique, aux pr
 
 - RATP : analyse fonctionnelle et analyse de la valeur appliquées à la maintenance ferroviaire.
 - Mines de Douai / JCM : analyse fonctionnelle et AMDEC d'un électrolyseur.
-- Data Engineer : transposition de l'analyse fonctionnelle aux projets de formation, notamment [Academy — P02](https://github.com/wahid-nejjam/academy-analyse-education).
+- Data Engineer : transposition de l'analyse fonctionnelle aux projets de formation, notamment [Academy — P02](https://github.com/wahid-nejjam/P02-academy-analyse-education).
 
 [Industrie](../README.md) · [Informatique](../../02-Informatique/) · [Éducation et formation](../../03-Education/)
