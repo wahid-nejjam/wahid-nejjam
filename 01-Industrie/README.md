@@ -8,7 +8,8 @@ Ingénieur généraliste des Mines de Douai, option production.
 | --- | --- |
 | Bureau d'études et conception | [Conception mécanique et R&D](Bureau-etudes-conception/) |
 | Production | [Industrialisation et production](Production/) |
-| Qualité | [Qualité, AMDEC et méthodes](Qualite-AMDEC/) |
+| Qualité | [Qualité et AMDEC](Qualite-AMDEC/) |
+| Méthodes transversales | [Analyse fonctionnelle, analyse de la valeur, CdCF et AMDEC](Methodes-transversales/) |
 | Gestion de projets | [Pilotage de projets industriels](Gestion-projets-industriels/) |
 
 [Retour au profil](../README.md)

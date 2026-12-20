@@ -23,4 +23,6 @@ Responsabilité de la filière mécanique et production, enseignement et respons
 
 [Portfolio de la formation Data Engineer](../02-Informatique/Data-Engineer/)
 
+[Méthodes d'ingénierie et transmission des compétences](../01-Industrie/Methodes-transversales/)
+
 [Retour au profil](../README.md)
