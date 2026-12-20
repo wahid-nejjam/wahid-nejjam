@@ -99,6 +99,12 @@ J'ai mobilisé mon expérience du pilotage pour manager le service, coordonner l
 | **ATHOME — Application de services** | Projet d'application pour géolocaliser et réserver des prestations de soins et de beauté, dans le cadre de la formation MOA / Product Owner. |
 | **Station météo connectée** | Développement d'un objet connecté et interactif dans le cadre de la formation Fabrication numérique. |
 
+### Portfolio Data Engineer · OpenClassrooms
+
+| Projet | Mission et compétences | Dépôt GitHub |
+| --- | --- | --- |
+| **P02 — Academy · EdStats** | Analyse exploratoire des données éducatives de la Banque mondiale : contrôle qualité, nettoyage, sélection des indicateurs, corrélations et présélection de marchés. **Python · Pandas · Seaborn · Jupyter** | [Consulter le projet P02](https://github.com/wahid-nejjam/academy-analyse-education) |
+
 > **Une continuité entre mes métiers.**  
 > Analyser une ligne de production, rédiger un cahier des charges ou déployer une application mobilise une même rigueur : comprendre les interactions, identifier les contraintes, vérifier le résultat et documenter le travail. C'est ce fil conducteur que je poursuis dans la data.
 
