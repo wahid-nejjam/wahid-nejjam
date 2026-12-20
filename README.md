@@ -22,6 +22,8 @@
 
 Saint-Malo, France · Mobilité nationale et internationale
 
+**Portfolio par domaine :** [Industrie](01-Industrie/) · [Informatique](02-Informatique/) · [Éducation et formation](03-Education/)
+
 </div>
 
 
@@ -190,7 +192,7 @@ De la conception mécanique à la production, je pilote des projets en intégran
 | Entreprise / structure | Responsabilités et contributions |
 | --- | --- |
 | **RATP** | Responsable projet MOA en maintenance ferroviaire : élaboration de **5 cahiers des charges fonctionnels**, analyse fonctionnelle et de la valeur, coordination dans le cadre des marchés publics. |
-| **ITII Normandie** | Responsable opérationnel de la filière mécanique et production, enseignement et responsabilité d'un **FabLab**. |
+| **ITII Normandie** | Responsable mécanique et production au sein de l'école d'ingénieurs ITII Normandie ; enseignement et responsabilité d'un **FabLab**. |
 | **Manurhin** | Pilotage de projets mécaniques de machines spéciales pour des programmes internationaux. |
 | **Compin** | Responsable projet intériorisme ferroviaire sur un programme de **202 véhicules**. |
 | **Bolloré** | Développement mécanique de **bornes de recharge pour véhicules électriques** et étude du refroidissement. |

@@ -1,0 +1,15 @@
+# Data Engineer et Sciences des Données
+
+**NEJJAM Wahid — Formation OpenClassrooms en cours**
+
+| Projet | Domaine | Accès |
+| --- | --- | --- |
+| P02 — Academy · EdStats | Analyse exploratoire des données éducatives | [Dépôt public](https://github.com/wahid-nejjam/academy-analyse-education) |
+| P03 — Laplace Immo | SQL et données immobilières | Publication prévue |
+| P04 — Audit | Audit d'un environnement de données | Publication prévue |
+| P05 — Migration MongoDB | NoSQL, contrôles d'intégrité et Docker Compose | Dépôt privé actuellement |
+| P06 | Projet de formation | Publication après validation |
+
+Chaque projet conserve son propre dépôt GitHub. Les contenus privés ne sont pas inclus dans ce portfolio public.
+
+[Retour à Informatique](../README.md)
