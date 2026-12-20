@@ -105,7 +105,7 @@ J'ai mobilisé mon expérience du pilotage pour manager le service, coordonner l
 
 | Projet | Mission et compétences | Dépôt GitHub |
 | --- | --- | --- |
-| **P01 — Découverte du parcours Data Engineer** | Premières manipulations de données : création de tableaux, filtrage, indexation et calculs. **Python · NumPy · Jupyter** | [Consulter le P01](https://github.com/wahid-nejjam/NEJJAM-Wahid) |
+| **P01 — Découverte du parcours Data Engineer** | Premières manipulations de données : création de tableaux, filtrage, indexation et calculs. **Python · NumPy · Jupyter** | [Consulter le P01](https://github.com/wahid-nejjam/P01-decouverte-data-engineer) |
 | **P02 — Academy · EdStats** | Analyse exploratoire des données éducatives de la Banque mondiale : contrôle qualité, nettoyage, sélection des indicateurs, corrélations et présélection de marchés. **Python · Pandas · Seaborn · Jupyter** | [Consulter le projet P02](https://github.com/wahid-nejjam/academy-analyse-education) |
 
 > **Une continuité entre mes métiers.**  
