@@ -8,9 +8,9 @@
 
 ---
 
-**Formation en cours · Recherche d’opportunités dans l’IT et la data**
+**Recherche de stage en Data Engineering · 70 h à distance · Dates à convenir**
 
-**Gestion de projets IT · MOA / Product Owner · DevOps · Data en formation**
+**Ingénieur Mines de Douai · Formation Data Engineering en cours · Industrie et IT**
 
 [![Informatique](https://img.shields.io/badge/INFORMATIQUE-007F86?style=for-the-badge)](#informatique)
 [![Méthodes](https://img.shields.io/badge/MÉTHODES_TRANSVERSALES-0F2942?style=for-the-badge)](#methodes)
@@ -29,11 +29,23 @@ Saint-Malo, France · Mobilité nationale et internationale
 
 ---
 
-## Mon objectif · Contribuer à des projets IT utiles aux métiers
+## Recherche de stage en Data Engineering
 
-Ingénieur des Mines de Douai, j'associe une expérience industrielle et managériale à un parcours en **gestion de projets IT, MOA, développement web et DevOps**. Je souhaite poursuivre mon évolution dans l'IT, au contact des équipes métiers et techniques.
+Ingénieur généraliste des Mines de Douai, je suis en formation **Expert Data Engineer et Sciences des Données** chez OpenClassrooms. Je recherche un **stage de 70 heures à distance depuis Saint-Malo**, avec des déplacements ponctuels possibles pour rencontrer l’équipe.
 
-**Mon atout : comprendre les contraintes du terrain pour cadrer les besoins, coordonner les intervenants et suivre la qualité des solutions.** En 2026, je complète ce socle par une formation **Expert Data Engineer et Sciences des Données**.
+**Dates flexibles**, avec un démarrage souhaité après la validation de mon dernier projet de formation.
+
+Pour cette mission courte, je peux contribuer à **structurer une base de données**, **contrôler la qualité des données** ou **automatiser un traitement récurrent**. Je suis aussi ouvert aux opportunités d’emploi ou de mission qui relient la Data, l’IT et l’industrie.
+
+### Portfolio Data Engineer · OpenClassrooms
+
+| Projet | Mission et compétences | Dépôt GitHub |
+| --- | --- | --- |
+| **P01 — Découverte du parcours Data Engineer** | Premières manipulations de données : création de tableaux, filtrage, indexation et calculs. **Python · NumPy · Jupyter** | [Consulter le P01](https://github.com/wahid-nejjam/P01-decouverte-data-engineer) |
+| **P02 — Academy · EdStats** | Analyse exploratoire des données éducatives de la Banque mondiale : contrôle qualité, nettoyage, sélection des indicateurs, corrélations et présélection de marchés. **Python · Pandas · Seaborn · Jupyter** | [Consulter le projet P02](https://github.com/wahid-nejjam/P02-academy-analyse-education) |
+| **P03 — Laplace Immo** | Modélisation relationnelle, contrôle qualité, jointures et 12 requêtes d'analyse immobilière sur un extrait de 34 169 ventes. **SQL · SQLite · Python · Jupyter** | [Consulter le projet P03](https://github.com/wahid-nejjam/P03-laplace-immo) |
+| **P04 — SuperSmartMarket · Audit des données** | Audit de la qualité, rapprochement ventes et logs, explication des écarts de chiffre d'affaires et prototype décisionnel résilient. **SQL · SQLite · Python · Audit** | [Consulter le projet P04](https://github.com/wahid-nejjam/P04-audit-donnees) |
+| **P05 — Migration CSV vers MongoDB** | Migration NoSQL de 55 500 lignes, contrôles d'intégrité et de typage BSON, authentification par rôles, conteneurisation et réimport. **Python · MongoDB · Docker Compose · PowerShell** | [Consulter le projet P05](https://github.com/wahid-nejjam/P05-migration-mongodb) |
 
 <a id="informatique"></a>
 
@@ -100,16 +112,6 @@ J'ai mobilisé mon expérience du pilotage pour manager le service, coordonner l
 | **ECE — Site de réservation** | Mise en œuvre d'un site internet de réservation pour un institut de coaching, dans le cadre de la formation Chef de projet web. |
 | **ATHOME — Application de services** | Projet d'application pour géolocaliser et réserver des prestations de soins et de beauté, dans le cadre de la formation MOA / Product Owner. |
 | **Station météo connectée** | Développement d'un objet connecté et interactif dans le cadre de la formation Fabrication numérique. |
-
-### Portfolio Data Engineer · OpenClassrooms
-
-| Projet | Mission et compétences | Dépôt GitHub |
-| --- | --- | --- |
-| **P01 — Découverte du parcours Data Engineer** | Premières manipulations de données : création de tableaux, filtrage, indexation et calculs. **Python · NumPy · Jupyter** | [Consulter le P01](https://github.com/wahid-nejjam/P01-decouverte-data-engineer) |
-| **P02 — Academy · EdStats** | Analyse exploratoire des données éducatives de la Banque mondiale : contrôle qualité, nettoyage, sélection des indicateurs, corrélations et présélection de marchés. **Python · Pandas · Seaborn · Jupyter** | [Consulter le projet P02](https://github.com/wahid-nejjam/P02-academy-analyse-education) |
-| **P03 — Laplace Immo** | Modélisation relationnelle, contrôle qualité, jointures et 12 requêtes d'analyse immobilière sur un extrait de 34 169 ventes. **SQL · SQLite · Python · Jupyter** | [Consulter le projet P03](https://github.com/wahid-nejjam/P03-laplace-immo) |
-| **P04 — SuperSmartMarket · Audit des données** | Audit de la qualité, rapprochement ventes et logs, explication des écarts de chiffre d'affaires et prototype décisionnel résilient. **SQL · SQLite · Python · Audit** | [Consulter le projet P04](https://github.com/wahid-nejjam/P04-audit-donnees) |
-| **P05 — Migration CSV vers MongoDB** | Migration NoSQL de 55 500 lignes, contrôles d'intégrité et de typage BSON, authentification par rôles, conteneurisation et réimport. **Python · MongoDB · Docker Compose · PowerShell** | [Consulter le projet P05](https://github.com/wahid-nejjam/P05-migration-mongodb) |
 
 > **Une continuité entre mes métiers.**  
 > Analyser une ligne de production, rédiger un cahier des charges ou déployer une application mobilise une même rigueur : comprendre les interactions, identifier les contraintes, vérifier le résultat et documenter le travail. C'est ce fil conducteur que je poursuis dans la data.
@@ -185,7 +187,9 @@ De la conception mécanique à la production, je pilote des projets en intégran
 
 ### Des réalisations qui illustrent mon parcours
 
-- **Concevoir pour les usages — JCDecaux** · Développement de mobiliers urbains, dont Vélib', sanitaires accessibles et kiosques.
+- **Mesurer la performance d’un procédé — Lafarge** · Essais industriels et analyse statistique pour évaluer l’effet des adjuvants sur le broyage du ciment. Cette expérience relie mon travail de terrain à ma pratique actuelle de l’analyse de données.
+- **Concevoir et industrialiser — JCDecaux** · Développement de mobiliers urbains, dont Vélib’, avec dossiers techniques, suivi des prototypes et de la fabrication en série.
+- **Planifier une production — Mines de Douai** · Pilotage d’un groupe de 10 élèves ingénieurs sur un projet de ligne d’assemblage de véhicules électriques : analyse fonctionnelle, planification et organisation des flux.
 - **Structurer un besoin complexe — RATP** · Élaboration de **5 cahiers des charges fonctionnels** pour la maintenance ferroviaire.
 - **Coordonner un programme industriel — Compin** · Responsabilité de projet en intériorisme ferroviaire sur un programme de **202 véhicules**.
 - **Accompagner de nouveaux usages — Bolloré** · Développement mécanique de bornes de recharge pour véhicules électriques.
