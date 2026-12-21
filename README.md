@@ -8,7 +8,7 @@
 
 ---
 
-**Recherche de stage en Data Engineering · À distance · Durée et dates à convenir**
+**Recherche de stage en Data Engineering · 6 mois à distance · Dates à convenir**
 
 **Ingénieur Mines de Douai · Formation Data Engineering en cours · Industrie et IT**
 
@@ -31,9 +31,9 @@ Saint-Malo, France · Mobilité nationale et internationale
 
 ## Recherche de stage en Data Engineering
 
-Ingénieur généraliste des Mines de Douai, je suis en formation **Expert Data Engineer et Sciences des Données** chez OpenClassrooms. Je recherche un **stage à distance depuis Saint-Malo**, avec des déplacements ponctuels possibles pour rencontrer l’équipe.
+Ingénieur généraliste des Mines de Douai, je suis en formation **Expert Data Engineer et Sciences des Données** chez OpenClassrooms. Je recherche un **stage de six mois à distance depuis Saint-Malo**, avec des déplacements ponctuels possibles pour rencontrer l’équipe.
 
-**Durée et dates à convenir**, avec la possibilité d’envisager un stage jusqu’à **six mois**, sous réserve qu’OpenClassrooms puisse établir une convention couvrant cette durée. Je souhaite idéalement commencer après la validation de mon dernier projet de formation.
+**Dates à convenir**, sous réserve de pouvoir établir une convention couvrant toute la durée du stage. Je souhaite idéalement commencer après la validation de mon dernier projet de formation.
 
 Selon les besoins de l’équipe, je peux contribuer à **structurer une base de données**, **contrôler la qualité des données** ou **automatiser un traitement récurrent**. Je suis aussi ouvert aux opportunités d’emploi ou de mission qui relient la Data, l’IT et l’industrie.
 
